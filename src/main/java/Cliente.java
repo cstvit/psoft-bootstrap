@@ -1,18 +1,19 @@
-public class Cliente extends Pessoa {
+public class Cliente {
 
-    private int ID;
+	private String nome;
+	private String email;
+	private String telefone;
+	private String endereço;
+	private String assinatura;
+	private List<ItemVenda> compras;
 
-    public Cliente(int ID, String nome, int idade, String cpf, String telefone, Endereco endereco, Profissao profissao){
-        super(nome, idade, cpf, telefone, endereco, profissao);
-        this.ID = ID;
-    }
+	public float desconto5porCento(float){
+	
+	
+	}
 
-    public int getID(){
-        return this.ID;
-    }
 
-    public void setID(int novoID){
-        this.ID = novoID;
-    }
+
+
 
 }
